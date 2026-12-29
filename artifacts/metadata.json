@@ -1,0 +1,63 @@
+{
+  "model_version": "dry-bean-mlp-v1",
+  "architecture": {
+    "class": "MLP",
+    "in_dim": 16,
+    "hidden_dims": [
+      256,
+      256,
+      128
+    ],
+    "out_dim": 7,
+    "dropout_rate": 0.0
+  },
+  "training": {
+    "seed": 42,
+    "optimizer": "Adam",
+    "learning_rate": 0.001,
+    "l2_lambda": 0.001,
+    "epochs": 150,
+    "batch_size": 64,
+    "splits_source": "D:\\machine_learning\\final\\dl-optimization-and-ecg-arrhythmia\\data\\processed\\dry_bean_splits.npz"
+  },
+  "feature_names": [
+    "Area",
+    "Perimeter",
+    "MajorAxisLength",
+    "MinorAxisLength",
+    "AspectRatio",
+    "Eccentricity",
+    "ConvexArea",
+    "EquivDiameter",
+    "Extent",
+    "Solidity",
+    "Roundness",
+    "Compactness",
+    "ShapeFactor1",
+    "ShapeFactor2",
+    "ShapeFactor3",
+    "ShapeFactor4"
+  ],
+  "class_names": [
+    "BARBUNYA",
+    "BOMBAY",
+    "CALI",
+    "DERMASON",
+    "HOROZ",
+    "SEKER",
+    "SIRA"
+  ],
+  "val_metrics": {
+    "loss": 0.202676,
+    "accuracy": 0.926145,
+    "macro_f1": 0.935428,
+    "weighted_f1": 0.925902
+  },
+  "test_metrics": {
+    "loss": 0.205836,
+    "accuracy": 0.924213,
+    "macro_f1": 0.937065,
+    "weighted_f1": 0.924087
+  },
+  "exported_at": "2026-12-29T16:20:08.850756+00:00"
+}
